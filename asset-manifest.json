@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Newzly/static/css/main.ad4bbdcc.css",
+    "main.js": "/Newzly/static/js/main.ab93e09b.js",
+    "static/js/453.7b87eb94.chunk.js": "/Newzly/static/js/453.7b87eb94.chunk.js",
+    "static/media/loading.gif": "/Newzly/static/media/loading.06614d2d8c71cd19a3ae.gif",
+    "index.html": "/Newzly/index.html",
+    "main.ad4bbdcc.css.map": "/Newzly/static/css/main.ad4bbdcc.css.map",
+    "main.ab93e09b.js.map": "/Newzly/static/js/main.ab93e09b.js.map",
+    "453.7b87eb94.chunk.js.map": "/Newzly/static/js/453.7b87eb94.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ad4bbdcc.css",
+    "static/js/main.ab93e09b.js"
+  ]
+}
